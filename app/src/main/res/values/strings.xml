@@ -1,0 +1,6 @@
+<resources>
+  <string name="app_name">Device ABI Checker</string>
+  <string name="abi">You\'re Running An %s Based Device.</string>
+  <string name="copy">Copy</string>
+  <string name="share">Share</string>
+</resources>
